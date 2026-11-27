@@ -98,7 +98,7 @@ ICONS = {"alert": "\U0001F6A8", "success": "\u2705", "otp": "\U0001F510", "info"
 def _telegram(method, **kwargs):
     """Call the Telegram API. Prints the reason in the terminal if it fails."""
     try:
-        r = requests.post(f"https://api.telegram.org/bot8848497670:AAH66nKSQokP__MyCCmIvkBvE7xi9Jljq_U/{method}",
+        r = requests.post(f"https://api.telegram.org/YOUR TokenU/{method}",
                           timeout=15, **kwargs)
         if r.status_code != 200:
             print(f"[TELEGRAM ERROR {r.status_code}] {r.text}")
